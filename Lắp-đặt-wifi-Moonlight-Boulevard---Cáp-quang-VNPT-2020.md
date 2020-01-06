@@ -33,76 +33,90 @@ VNPT Bình Tân xin gửi lời chúc mừng đến quý khách đã nhận nhà
 Lắp đặt gói internet đơn lẻ HOME INTERNET tại Moonlight Boulevard, quý khách được tặng đến 4 tháng cước khi trả trước 12 tháng và 2 tháng cước khi trả trước 6 tháng.
 
 Ngoài ra, quý khách còn được miễn phí hòa mạng và trang bị modem wifi miễn phí.
+![](https://vnpt24h.vn/uploads/2020/01/BANG-GIA-INTERNET-VNPT-TPHCM-NOI-THANH.gif)
 
-**HOME 3 **
-Tốc độ cáp quang wifi 50Mbps
-Cước từng tháng: 259.000 đồng.
-Gói 6 tháng tặng 2 tháng cước: 1.554.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 3.108.000 đồng.
+**HOME 3**
+
+* Tốc độ cáp quang wifi **50Mbps**
+* Cước từng tháng: 259.000 đồng.
+* Gói 6 tháng tặng 2 tháng cước: 1.554.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 3.108.000 đồng.
+
 **HOME 2**
-Tốc độ cáp quang wifi 40Mbps
-Cước từng tháng: 219.000 đồng.
-Gói 6 tháng tặng 2 tháng cước: 1.314.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 2.628.000 đồng.
+
+* Tốc độ cáp quang wifi **40Mbps**
+* Cước từng tháng: 219.000 đồng.
+* Gói 6 tháng tặng 2 tháng cước: 1.314.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 2.628.000 đồng.
+
 **HOME 1**
-Tốc độ cáp quang wifi 30Mbps
-Cước từng tháng: 189.000 đồng.
-Gói 6 tháng tặng 2 tháng cước: 1.134.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 2.268.000 đồng.
+
+* Tốc độ cáp quang wifi **30Mbps**
+* Cước từng tháng: 189.000 đồng.
+* Gói 6 tháng tặng 2 tháng cước: 1.134.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 2.268.000 đồng.
 
 Chỉ thêm 6.000 đồng/tháng, quý khách có ngay gói Home TV (wifi + truyền hình Mytv). Cụ thể mời quý khách xem bảng giá bên dưới.
 
 ## [GÓI HOME TV TẠI MOONLIGHT BOULEVARD](https://vnpt24h.vn/fibervnn/2020-lap-dat-wifi-moonlight-boulevard-cap-quang-vnpt-2020.html)
+
 **HOME TV3**
-Tốc độ cáp quang wifi 50Mbps.
-Truyền hình Mytv gói nâng cao 176 kênh.
-Cước từng tháng: 248.500 đồng, giá rẻ hơn cả gói Home 3 50Mbps.
-Gói 6 tháng tặng 2 tháng cước: 1.491.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 2.982.000 đồng.
+
+* Tốc độ cáp quang wifi **50Mbps**.
+* Truyền hình Mytv gói nâng cao 176 kênh.
+* Cước từng tháng: 248.500 đồng, giá rẻ hơn cả gói Home 3 50Mbps.
+* Gói 6 tháng tặng 2 tháng cước: 1.491.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 2.982.000 đồng.
 
 Gói Home TV3 có K+: vui lòng liên hệ 0822700800
 
 **HOME TV2**
-Tốc độ cáp quang wifi 40Mbps.
-Truyền hình Mytv gói nâng cao 176 kênh.
-Cước từng tháng: 225.000 đồng, chỉ cao hơn gói Home 2 - 40Mbps 6.000 đồng/tháng.
-Gói 6 tháng tặng 2 tháng cước: 1.350.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 2.700.000 đồng.
+
+* Tốc độ cáp quang wifi **40Mbps**.
+* Truyền hình Mytv gói nâng cao 176 kênh.
+* Cước từng tháng: 225.000 đồng, chỉ cao hơn gói Home 2 - 40Mbps 6.000 đồng/tháng.
+* Gói 6 tháng tặng 2 tháng cước: 1.350.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 2.700.000 đồng.
 
 Gói Home TV2 có K+: vui lòng liên hệ 0822700800
 
 **HOME TV1**
-Tốc độ cáp quang wifi 30Mbps.
-Truyền hình Mytv gói nâng cao 176 kênh.
-Cước từng tháng: 195.000 đồng, chỉ cao hơn gói Home 1 30Mbps 6.000 đồng/tháng.
-Gói 6 tháng tặng 2 tháng cước: 1.170.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 2.340.000 đồng.
+
+* Tốc độ cáp quang wifi **30Mbps**.
+* Truyền hình Mytv gói nâng cao 176 kênh.
+* Cước từng tháng: 195.000 đồng, chỉ cao hơn gói Home 1 30Mbps 6.000 đồng/tháng.
+* Gói 6 tháng tặng 2 tháng cước: 1.170.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 2.340.000 đồng.
 
 Bảng giá trên áp dụng xem trên Smart TV cài được app MyTV NET. Tivi quý khách khách không cài được app MytvNET, VNPT sẽ trang bị cho quý khách SmartBox cấu hình cao "biến tivi thường thành tivi thông minh", chỉ thêm 44.000 đồng/tháng
 
 Cụ thể gói cước HOME TV KÈM SMARTBOX DÀNH CHO TIVI THƯỜNG NHƯ SAU:
 
 **HOME TV3 SMARTBOX**
-Tốc độ cáp quang wifi 50Mbps.
-Truyền hình Mytv gói nâng cao 176 kênh.
-Cước từng tháng: 292.500 đồng.
-Gói 6 tháng tặng 2 tháng cước: 1.755.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 3.510.000 đồng.
+
+* Tốc độ cáp quang wifi 50Mbps.
+* Truyền hình Mytv gói nâng cao 176 kênh.
+* Cước từng tháng: 292.500 đồng.
+* Gói 6 tháng tặng 2 tháng cước: 1.755.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 3.510.000 đồng.
+
 **HOME TV2 SMARTBOX**
-Tốc độ cáp quang wifi 40Mbps.
-Truyền hình Mytv gói nâng cao 176 kênh.
-Cước từng tháng: 269.000 đồng.
-Gói 6 tháng tặng 2 tháng cước: 1.614.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 3.228.000 đồng.
+
+* Tốc độ cáp quang wifi 40Mbps.
+* Truyền hình Mytv gói nâng cao 176 kênh.
+* Cước từng tháng: 269.000 đồng.
+* Gói 6 tháng tặng 2 tháng cước: 1.614.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 3.228.000 đồng.
 
 Gói Home TV2 có K+: vui lòng liên hệ 0822700800
 
 **HOME TV1 SMARTBOX**
-Tốc độ cáp quang wifi 30Mbps.
-Truyền hình Mytv gói nâng cao 176 kênh.
-Cước từng tháng: 239.000 đồng.
-Gói 6 tháng tặng 2 tháng cước: 1.434.000 đồng.
-Gói 12 tháng tặng 4 tháng cước: 2.868.000 đồng.
+
+* Tốc độ cáp quang wifi 30Mbps.
+* Truyền hình Mytv gói nâng cao 176 kênh.
+* Cước từng tháng: 239.000 đồng.
+* Gói 6 tháng tặng 2 tháng cước: 1.434.000 đồng.
+* Gói 12 tháng tặng 4 tháng cước: 2.868.000 đồng.
 
 ## [GÓI HOME COMBO TẠI MOONLIGHT BOULEVARD (INTERNET + MYTV + DI ĐỘNG VINAPHONE)](https://vnpt24h.vn/fibervnn/internet-vnpt-moonlight-boulevard-quan-binh-tan-%e2%98%86-vnpt-binh-tan-%e2%98%86.html)
 
@@ -123,11 +137,11 @@ Home combo là gói cước đa dịch vụ của VNPT Vinaphone. Các dịch v�
 
 Từ khi tiếp nhận thông tin yêu cầu lắp đặt mạng, nhân viên kinh doanh sẽ thực hiện chuyển lệnh thi công trong 5 đến 10 phút. Nhân viên kỹ thuật sẽ liên hệ quý khách hẹn giờ đến lắp đặt theo yêu cầu của quý khách. VNPT cam kết lắp đặt nhanh trong 24h làm việc.
 
-LẮP INTERNET TẠI CĂN HỘ MOONLIGHT BÌNH TÂN THANH TOÁN NHƯ THẾ NÀO?
+### LẮP INTERNET TẠI CĂN HỘ MOONLIGHT BÌNH TÂN THANH TOÁN NHƯ THẾ NÀO?
 
 Sau khi nhân viên kỹ thuật lắp đặt xong, quý khách kiểm tra lại các ưu đãi theo như nhân viên đã tư vấn, quý khách thanh toán tiền mặt cho NV kỹ thuật lắp đặt.
 
-LẮP MẠNG WIFI XONG, VỀ SAU CÓ SỰ CỐ GỌI SỐ NÀO ĐỂ SỬA CHỮA?
+### LẮP MẠNG WIFI XONG, VỀ SAU CÓ SỰ CỐ GỌI SỐ NÀO ĐỂ SỬA CHỮA?
 
 Quý khách vui lòng liên hệ **0822700800 **hoặc gọi trực tiếp cho NV kỹ thuật để kịp thời khắc phục sự cố.
 
