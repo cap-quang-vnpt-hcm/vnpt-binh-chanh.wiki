@@ -13,7 +13,7 @@ CHƯƠNG TRÌNH KHUYẾN MÃI LẮP ĐẶT WIFI VNPT TẠI MOONLIGHT BOULEVARD 2
 
 > KHUYẾN MÃI MỚI NHẤT: 6 THÁNG TẶNG 2 THÁNG
 
-Liên hệ lắp mạng VNPT tại TP Hồ Chí Minh
+**Hotline 0822700800** tiếp nhận thông tin [đăng ký internet wifi, truyền hình Mytv tại Moonlight Boulevard Bình Tân](https://vnpt24h.vn/fibervnn/2020-lap-dat-wifi-moonlight-boulevard-cap-quang-vnpt-2020.html)
 
 Chi tiết tại: [đây](https://vnpt24h.vn/fibervnn/2020-lap-dat-wifi-moonlight-boulevard-cap-quang-vnpt-2020.html)
 
